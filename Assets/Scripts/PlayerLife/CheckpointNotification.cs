@@ -7,7 +7,7 @@ namespace SuperFinalFuse.PlayerLife
     [RequireComponent(typeof(Canvas))]
     public sealed class CheckpointNotification : MonoBehaviour
     {
-        [SerializeField, Min(0.1f)] private float displayDuration = 5f;
+        [SerializeField, Min(0.1f)] private float displayDuration = 2f;
 
         private GameObject panel;
         private Font notificationFont;
